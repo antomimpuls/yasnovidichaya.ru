@@ -25,8 +25,8 @@
 <script>
 
 const SITE_SETTINGS = {
-  'phoneNumber': '+79036362458',
-  'psychicName': 'Лидия Николаевна',
+  'phoneNumber': '+79175880592',
+  'psychicName': 'Элеонора',
   'city': 'Москва (район Таганский)',
   'address': 'г. Москва, ул. Верхняя Радищевская, д. 15/2, кабинет 12',
   'enableRedirect': false,
@@ -34,8 +34,8 @@ const SITE_SETTINGS = {
   'redirectDelaySeconds': 15,
   'siteUrl': 'https://yasnovidichaya.ru/',
   'whatsappMessage': 'Здравствуйте, хочу обратиться к вам за помощью.',
-  'telegramEnabled': 1,
-  'telegramNickname': 'Lidya_00',
+  'telegramEnabled': true,
+  'telegramNickname': 'Eleonora003',
   'yandexMetrikaId': '112714733',
   'psychicImageURL': 'https://yasnovidichaya.ru/photo-b77e928ab3bd424891be3d34fa9ac6e0.jpg',
   'workingHours': 'ежедневно 08:00-22:00',
@@ -46,7 +46,7 @@ const SITE_SETTINGS = {
   "maxUrl": ""
 };
 
-const PSYCHIC_NAME=SITE_SETTINGS.psychicName||'Лидия Николаевна';
+const PSYCHIC_NAME=SITE_SETTINGS.psychicName||'Элеонора';
 
 const PHONE_DIGITS=(SITE_SETTINGS.phoneNumber||'').replace(/\D/g,'');
 
@@ -54,9 +54,9 @@ const WHATSAPP_MESSAGE=PSYCHIC_NAME ? `Здравствуйте, ${PSYCHIC_NAME}
 
 const ENCODED_MESSAGE=encodeURIComponent(WHATSAPP_MESSAGE);
 
-const WA_URL=PHONE_DIGITS?`https://wa.me/${PHONE_DIGITS}?text=${ENCODED_MESSAGE}`:'';
+const WA_URL="https://wa.me/79175880592?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%AD%D0%BB%D0%B5%D0%BE%D0%BD%D0%BE%D1%80%D0%B0%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
 
-const FALLBACK_WA_URL=PHONE_DIGITS?`https://wa.me/${PHONE_DIGITS}`:'https://wa.me/79592543085';
+const FALLBACK_WA_URL="https://wa.me/79175880592?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%AD%D0%BB%D0%B5%D0%BE%D0%BD%D0%BE%D1%80%D0%B0%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
 
 const TARGET_WA_URL=WA_URL||FALLBACK_WA_URL;
 
@@ -64,7 +64,7 @@ const TELEGRAM_ENABLED=Number(SITE_SETTINGS.telegramEnabled||0)===1;
 
 const TELEGRAM_NICKNAME=(SITE_SETTINGS.telegramNickname||'').replace(/^@+/,'');
 
-const TELEGRAM_URL=TELEGRAM_ENABLED&&TELEGRAM_NICKNAME?`https://t.me/${TELEGRAM_NICKNAME}?text=${ENCODED_MESSAGE}`:'';
+const TELEGRAM_URL="https://t.me/Eleonora003?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%AD%D0%BB%D0%B5%D0%BE%D0%BD%D0%BE%D1%80%D0%B0%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
 
 
 const SITE_STATS_TRACKER_CONFIG = {
@@ -1455,15 +1455,16 @@ body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contact
  body .sticky-messengers.sticky-messengers:not(.is-open)>.btn:is(.btn-wa,.btn-tg){padding-inline:6px!important;gap:4px!important}
 }
 </style>
+<!-- nav-e7277cbdc6 4d82d79e77d7 -->
 </head>
 
 <body>
 
 <div class="sticky-messengers" id="stickyMessengers">
 
-<a class="btn btn-wa" data-wa="true" data-msg-url="https://wa.me/79592543085" rel="noopener" target="_blank">Написать в WhatsApp</a>
+<a class="btn btn-wa" data-wa="true" data-msg-url="https://wa.me/79175880592" rel="noopener" target="_blank">Написать в WhatsApp</a>
 
-<a class="btn btn-tg" data-telegram="true" data-msg-url="https://t.me/anna_more_magic" rel="noopener" target="_blank">Написать в Telegram</a>
+<a class="btn btn-tg" data-telegram="true" data-msg-url="https://t.me/Eleonora003" rel="noopener" target="_blank">Написать в Telegram</a>
 
 </div>
 
@@ -1495,9 +1496,9 @@ body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contact
 
 <div class="hero-cta">
 
-<a class="btn btn-wa" data-wa="true" data-msg-url="https://wa.me/79592543085" rel="noopener" target="_blank">Написать в WhatsApp</a>
+<a class="btn btn-wa" data-wa="true" data-msg-url="https://wa.me/79175880592" rel="noopener" target="_blank">Написать в WhatsApp</a>
 
-<a class="btn btn-tg" data-telegram="true" data-msg-url="https://t.me/anna_more_magic" rel="noopener" target="_blank">Написать в Telegram</a>
+<a class="btn btn-tg" data-telegram="true" data-msg-url="https://t.me/Eleonora003" rel="noopener" target="_blank">Написать в Telegram</a>
 
 </div>
 
@@ -2351,7 +2352,7 @@ body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contact
 
 </div><p style="font-size:0.9rem;color:#9cb7d1;font-style:italic;margin-bottom:30px">Дата последнего обновления: 20 января 2026 года</p><h2>1. Общие положения</h2><p>Этот документ описывает, как сайт обрабатывает и защищает ваши данные.</p><p>Используя сайт и обращаясь за консультацией, вы подтверждаете согласие с правилами ниже.</p><h2>2. Какие данные мы получаем</h2><p>Берём только минимум, необходимый для связи и ответа на ваш запрос.</p><ul><li>Имя, телефон, email, мессенджер для обратной связи</li><li>Сообщения, фото или аудио, которые вы отправляете добровольно</li><li>Технические данные: cookie, IP, тип устройства</li></ul><h2>3. Как используем данные</h2><p>Данные нужны для оказания услуги и улучшения качества консультаций.</p><ul><li>Связь с клиентом и подготовка рекомендаций</li><li>Ведение учёта обращений и финансовой отчётности</li><li>Аналитика обезличенного трафика</li></ul><h2>4. Передача третьим лицам</h2><p>Мы не передаём личные данные посторонним лицам без вашего согласия.</p><p>Исключения возможны только в случаях, предусмотренных законодательством РФ.</p><h2>5. Безопасность</h2><p>Используем технические меры защиты, ограничиваем доступ к данным.</p><p>Доступ имеют только специалисты, которым это необходимо для работы.</p><h2>6. Cookie и аналитика</h2><p>Сайт использует cookie и сервис веб‑аналитики Яндекс.Метрика.</p><p>Вы можете отключить cookie в браузере — часть функций может работать некорректно.</p><h2>7. Права пользователя</h2><p>Вы можете запросить обновление или удаление своих данных.</p><p>Для этого напишите на контактный email, указанный ниже.</p><h2>8. Контактная информация</h2><div class="company-info">
 
-<p>Телефон: <a href="tel:+7 (959) 254-30-85" style="color:#38bdf8;text-decoration:none">+7 (959) 254-30-85</a></p>
+<p>Телефон: <a href="tel:+79175880592" style="color:#38bdf8;text-decoration:none">+7 (917) 588-05-92</a></p>
 
 <p>Email: <a href="mailto:info@yasnovidichaya.ru" style="color:#38bdf8;text-decoration:none">info@yasnovidichaya.ru</a></p>
 
@@ -2899,7 +2900,7 @@ function replaceNamePlaceholders(name){
 
 function setImagesAndTexts(){
 
-    const psychicName = SETTINGS.psychicName || 'Лидия Николаевна';
+    const psychicName = SETTINGS.psychicName || 'Элеонора';
 
     replaceNamePlaceholders(psychicName);
 
